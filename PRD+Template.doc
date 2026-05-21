@@ -1,0 +1,519 @@
+Date: Thu, 26 Feb 2026 04:48:42 +0000 (UTC)
+Message-ID: <777773688.31.1772081322852@3a6004cd1da1>
+Subject: Exported From Confluence
+MIME-Version: 1.0
+Content-Type: multipart/related; 
+	boundary="----=_Part_30_615623639.1772081322851"
+
+------=_Part_30_615623639.1772081322851
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+Content-Location: file:///C:/exported.html
+
+<html xmlns:o=3D'urn:schemas-microsoft-com:office:office'
+      xmlns:w=3D'urn:schemas-microsoft-com:office:word'
+      xmlns:v=3D'urn:schemas-microsoft-com:vml'
+      xmlns=3D'urn:w3-org-ns:HTML'>
+<head>
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8=
+">
+    <title>PRD Template</title>
+    <!--[if gte mso 9]>
+    <xml>
+        <o:OfficeDocumentSettings>
+            <o:TargetScreenSize>1024x640</o:TargetScreenSize>
+            <o:PixelsPerInch>72</o:PixelsPerInch>
+            <o:AllowPNG/>
+        </o:OfficeDocumentSettings>
+        <w:WordDocument>
+            <w:View>Print</w:View>
+            <w:Zoom>90</w:Zoom>
+            <w:DoNotOptimizeForBrowser/>
+        </w:WordDocument>
+    </xml>
+    <![endif]-->
+    <style>
+                <!--
+        @page Section1 {
+            size: 8.5in 11.0in;
+            margin: 1.0in;
+            mso-header-margin: .5in;
+            mso-footer-margin: .5in;
+            mso-paper-source: 0;
+        }
+
+        table {
+            border: solid 1px;
+            border-collapse: collapse;
+        }
+
+        table td, table th {
+            border: solid 1px;
+            padding: 5px;
+        }
+
+        td {
+            page-break-inside: avoid;
+        }
+
+        tr {
+            page-break-after: avoid;
+        }
+
+        div.Section1 {
+            page: Section1;
+        }
+
+        /* Confluence print stylesheet. Common to all themes for print medi=
+a */
+/* Full of !important until we improve batching for print CSS */
+
+@media print {
+    #main {
+        padding-bottom: 1em !important; /* The default padding of 6em is to=
+o much for printouts */
+    }
+
+    body {
+        font: var(--ds-font-body-small, Arial, Helvetica, FreeSans, sans-se=
+rif);
+    }
+
+    body, #full-height-container, #main, #page, #content, .has-personal-sid=
+ebar #content {
+        background: var(--ds-surface, #fff) !important;
+        color: var(--ds-text, #000) !important;
+        border: 0 !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        display: block !important;
+    }
+
+    a, a:link, a:visited, a:focus, a:hover, a:active {
+        color: var(--ds-text, #000);
+    }
+
+    #content h1,
+    #content h2,
+    #content h3,
+    #content h4,
+    #content h5,
+    #content h6 {
+        page-break-after: avoid;
+    }
+
+    pre {
+        font: var(--ds-font-code, Monaco, "Courier New", monospace);
+    }
+
+    #header,
+    .aui-header-inner,
+    #navigation,
+    #sidebar,
+    .sidebar,
+    #personal-info-sidebar,
+    .ia-fixed-sidebar,
+    .page-actions,
+    .navmenu,
+    .ajs-menu-bar,
+    .noprint,
+    .inline-control-link,
+    .inline-control-link a,
+    a.show-labels-editor,
+    .global-comment-actions,
+    .comment-actions,
+    .quick-comment-container,
+    #addcomment {
+        display: none !important;
+    }
+
+    /* CONF-28544 cannot print multiple pages in IE */
+    #splitter-content {
+        position: relative !important;
+    }
+
+    .comment .date::before {
+        content: none !important; /* remove middot for print view */
+    }
+
+    h1.pagetitle img {
+        height: auto;
+        width: auto;
+    }
+
+    .print-only {
+        display: block;
+    }
+
+    #footer {
+        position: relative !important; /* CONF-17506 Place the footer at en=
+d of the content */
+        margin: 0;
+        padding: 0;
+        background: none;
+        clear: both;
+    }
+
+    #poweredby {
+        border-top: none;
+        background: none;
+    }
+
+    #poweredby li.print-only {
+        display: list-item;
+        font-style: italic;
+    }
+
+    #poweredby li.noprint {
+        display: none;
+    }
+
+    /* no width controls in print */
+    .wiki-content .table-wrap,
+    .wiki-content p,
+    .panel .codeContent,
+    .panel .codeContent pre,
+    .image-wrap {
+        overflow: visible !important;
+    }
+
+    /* TODO - should this work? */
+    #children-section,
+    #comments-section .comment,
+    #comments-section .comment .comment-body,
+    #comments-section .comment .comment-content,
+    #comments-section .comment p {
+        page-break-inside: avoid;
+    }
+
+    #page-children a {
+        text-decoration: none;
+    }
+
+    /**
+     hide twixies
+
+     the specificity here is a hack because print styles
+     are getting loaded before the base styles. */
+    #comments-section.pageSection .section-header,
+    #comments-section.pageSection .section-title,
+    #children-section.pageSection .section-header,
+    #children-section.pageSection .section-title,
+    .children-show-hide {
+        padding-left: 0;
+        margin-left: 0;
+    }
+
+    .children-show-hide.icon {
+        display: none;
+    }
+
+    /* personal sidebar */
+    .has-personal-sidebar #content {
+        margin-right: 0px;
+    }
+
+    .has-personal-sidebar #content .pageSection {
+        margin-right: 0px;
+    }
+
+    .no-print, .no-print * {
+        display: none !important;
+    }
+}
+-->
+    </style>
+</head>
+<body>
+    <h1>PRD Template</h1>
+    <div class=3D"Section1">
+        <h1 id=3D"PRDTemplate-ProductRequirementsDocument(PRD)">Product Req=
+uirements Document (PRD)</h1>
+<p><strong>Document Control</strong></p>
+<ul>
+<li>
+<p>Document ID: PRD-[Product ID]-[Version]</p></li>
+<li>
+<p>Version: 1.0</p></li>
+<li>
+<p>Date: June 17, 2025</p></li>
+<li>
+<p>Owner: Tarun Kumar / Onwer Name</p></li>
+<li>
+<p>Approvers: <a class=3D"confluence-userlink user-mention" data-account-id=
+=3D"712020:fcad77a1-3987-48d6-ac24-0eb8e14a13b8" href=3D"https://htmedia.at=
+lassian.net/wiki/people/712020:fcad77a1-3987-48d6-ac24-0eb8e14a13b8?ref=3Dc=
+onfluence" target=3D"_blank" data-linked-resource-id=3D"333152278" data-lin=
+ked-resource-version=3D"1" data-linked-resource-type=3D"userinfo" data-base=
+-url=3D"https://htmedia.atlassian.net/wiki">Abhishek Sharma</a> <a class=3D=
+"confluence-userlink user-mention" data-account-id=3D"6353c3587d4645af4f014=
+2b9" href=3D"https://htmedia.atlassian.net/wiki/people/6353c3587d4645af4f01=
+42b9?ref=3Dconfluence" target=3D"_blank" data-linked-resource-id=3D"7536872=
+" data-linked-resource-version=3D"1" data-linked-resource-type=3D"userinfo"=
+ data-base-url=3D"https://htmedia.atlassian.net/wiki">Amit Verma ( Technolo=
+gy - New Delhi )</a></p></li>
+<li>
+<p>Status: [Draft/In Review/Approved]</p></li>
+</ul>
+<h2 id=3D"PRDTemplate-1.Introduction">1. Introduction</h2>
+<h3 id=3D"PRDTemplate-1.1Scope">1.1 Scope</h3>
+<p>[Define what is included and excluded from the scope of this product]</p=
+>
+<ol start=3D"1">
+<li>
+<p>Teams Involvement required</p></li>
+<li>
+<p>Impact on Platform [MWeb/APPs]</p></li>
+<li>
+<p>Impact on Sites [LM/HT/LH/PF]</p></li>
+</ol>
+<h3 id=3D"PRDTemplate-1.2DefinitionsandAcronyms">1.2 Definitions and Acrony=
+ms</h3>
+<div class=3D"table-wrap">
+<table data-table-width=3D"760" data-layout=3D"default" data-local-id=3D"08=
+81b938-7b3f-4d39-aba6-ead498084bd0" class=3D"confluenceTable">
+<tbody>
+<tr>
+<th class=3D"confluenceTh">
+<p>Term</p></th>
+<th class=3D"confluenceTh">
+<p>Definition</p></th>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p>[Term 1]</p></td>
+<td class=3D"confluenceTd">
+<p>[Definition 1]</p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p>[Term 2]</p></td>
+<td class=3D"confluenceTd">
+<p>[Definition 2]</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id=3D"PRDTemplate-1.3References">1.3 References</h3>
+<p>[List any related documents, including links when available]</p>
+<h2 id=3D"PRDTemplate-2.ProductOverview">2. Product Overview</h2>
+<h3 id=3D"PRDTemplate-2.1ProductVision">2.1 Product Vision</h3>
+<p>[A high-level statement of the overarching goal of the product]</p>
+<h3 id=3D"PRDTemplate-2.2ProductObjectives">2.2 Product Objectives</h3>
+<p>[List the key objectives this product aims to achieve]</p>
+<h3 id=3D"PRDTemplate-2.3TargetUsers/Personas">2.3 Target Users/Personas</h=
+3>
+<p>[Describe the primary users of the product]</p>
+<ul>
+<li>
+<p>Persona 1: [Description]</p></li>
+<li>
+<p>Persona 2: [Description]</p></li>
+</ul>
+<h3 id=3D"PRDTemplate-2.4UserStories">2.4 User Stories</h3>
+<p>[List high-level user stories]</p>
+<ul>
+<li>
+<p>As a [type of user], I want to [action] so that [benefit].</p></li>
+<li>
+<p>As a [type of user], I want to [action] so that [benefit].</p></li>
+</ul>
+<h3 id=3D"PRDTemplate-2.5KeySuccessMetrics-Measurable">2.5 Key Success Metr=
+ics- Measurable</h3>
+<p>[Define how success will be measured for this product]</p>
+<h2 id=3D"PRDTemplate-3.MarketAnalysis">3. Market Analysis</h2>
+<h3 id=3D"PRDTemplate-3.1ProblemStatement">3.1 Problem Statement</h3>
+<p>[Clear articulation of the problem this product solves]</p>
+<h3 id=3D"PRDTemplate-3.2CompetitiveAnalysis">3.2 Competitive Analysis</h3>
+<p>[Summary of similar products in the market]</p>
+<div class=3D"table-wrap">
+<table data-table-width=3D"760" data-layout=3D"default" data-local-id=3D"e2=
+558843-649a-4340-97ff-c9c16f1a9cf9" class=3D"confluenceTable">
+<tbody>
+<tr>
+<th class=3D"confluenceTh">
+<p>Competitor</p></th>
+<th class=3D"confluenceTh">
+<p>Strengths</p></th>
+<th class=3D"confluenceTh">
+<p>Weaknesses</p></th>
+<th class=3D"confluenceTh">
+<p>Differentiation</p></th>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p>[Competitor 1]</p></td>
+<td class=3D"confluenceTd">
+<p>[Strengths]</p></td>
+<td class=3D"confluenceTd">
+<p>[Weaknesses]</p></td>
+<td class=3D"confluenceTd">
+<p>[How we're different]</p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p>[Competitor 2]</p></td>
+<td class=3D"confluenceTd">
+<p>[Strengths]</p></td>
+<td class=3D"confluenceTd">
+<p>[Weaknesses]</p></td>
+<td class=3D"confluenceTd">
+<p>[How we're different]</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id=3D"PRDTemplate-3.3MarketOpportunity">3.3 Market Opportunity</h3>
+<p>[Size of market, growth potential, and why this is a good opportunity]</=
+p>
+<h2 id=3D"PRDTemplate-4.ProductRequirements">4. Product Requirements</h2>
+<h3 id=3D"PRDTemplate-4.1FunctionalRequirements">4.1 Functional Requirement=
+s</h3>
+<p>[Detailed description of product features and functionality]</p>
+<h4 id=3D"PRDTemplate-4.1.1FeatureGroup1">4.1.1 Feature Group 1</h4>
+<ul>
+<li>
+<p><strong>FR1</strong>: [Requirement description]</p>
+<ul>
+<li>
+<p>Priority: [Must Have/Should Have/Nice to Have]</p></li>
+<li>
+<p>Acceptance Criteria: [Measurable outcomes]</p></li>
+<li>
+<p>Notes: [Additional information]</p></li>
+</ul></li>
+<li>
+<p><strong>FR2</strong>: [Requirement description]</p>
+<ul>
+<li>
+<p>Priority: [Must Have/Should Have/Nice to Have]</p></li>
+<li>
+<p>Acceptance Criteria: [Measurable outcomes]</p></li>
+<li>
+<p>Notes: [Additional information]</p></li>
+</ul></li>
+</ul>
+<h3 id=3D"PRDTemplate-4.2Non-FunctionalRequirements">4.2 Non-Functional Req=
+uirements</h3>
+<h4 id=3D"PRDTemplate-4.2.1PerformanceRequirements">4.2.1 Performance Requi=
+rements</h4>
+<ul>
+<li>
+<p><strong>NFR1</strong>: [Requirement description]</p>
+<ul>
+<li>
+<p>Metric: [How it will be measured]</p></li>
+<li>
+<p>Target: [The goal]</p></li>
+</ul></li>
+</ul>
+<h4 id=3D"PRDTemplate-4.2.2UsabilityRequirements">4.2.2 Usability Requireme=
+nts</h4>
+<ul>
+<li>
+<p><strong>NFR2</strong>: [Requirement description]</p></li>
+</ul>
+<h4 id=3D"PRDTemplate-4.2.3CompatibilityRequirements">4.2.3 Compatibility R=
+equirements</h4>
+<ul>
+<li>
+<p><strong>NFR3</strong>: [Requirement description]</p></li>
+</ul>
+<h3 id=3D"PRDTemplate-4.2.4AnalyticsRequirements">4.2.4 Analytics Requireme=
+nts</h3>
+<ul>
+<li>
+<p><strong>NFR4</strong>: [What events data needs to be collected and how]<=
+/p></li>
+</ul>
+<h2 id=3D"PRDTemplate-5.UserExperience">5. User Experience</h2>
+<h3 id=3D"PRDTemplate-5.1UserFlows">5.1 User Flows</h3>
+<p>[Describe key user journeys through the product]</p>
+<h3 id=3D"PRDTemplate-5.2Wireframes/Mockups">5.2 Wireframes/Mockups</h3>
+<p>[Include or reference design artifacts]</p>
+<h3 id=3D"PRDTemplate-5.3DesignRequirements">5.3 Design Requirements</h3>
+<p>[Color schemes, typography, design principles to follow]</p>
+<h2 id=3D"PRDTemplate-6.Go-to-MarketStrategy">6. Go-to-Market Strategy</h2>
+<h3 id=3D"PRDTemplate-6.1LaunchPlan">6.1 Launch Plan</h3>
+<p>[High-level launch strategy]</p>
+<h2 id=3D"PRDTemplate-7.ConstraintsandDependencies">7. Constraints and Depe=
+ndencies</h2>
+<h3 id=3D"PRDTemplate-7.1Constraints">7.1 Constraints</h3>
+<p>[Limitations on budget, resources, time, technology, etc.]</p>
+<h3 id=3D"PRDTemplate-7.2Dependencies">7.2 Dependencies</h3>
+<p>[External factors or other projects this depends on]</p>
+<h3 id=3D"PRDTemplate-7.3Assumptions">7.3 Assumptions</h3>
+<p>[Assumptions made in developing this PRD]</p>
+<h2 id=3D"PRDTemplate-8.Approvals">8. Approvals</h2>
+<div class=3D"table-wrap">
+<table data-table-width=3D"760" data-layout=3D"default" data-local-id=3D"c5=
+e3a7cf-0bee-4d06-b7db-7c380c88862a" class=3D"confluenceTable">
+<tbody>
+<tr>
+<th class=3D"confluenceTh">
+<p>Role</p></th>
+<th class=3D"confluenceTh">
+<p>Name</p></th>
+<th class=3D"confluenceTh">
+<p>Signature</p></th>
+<th class=3D"confluenceTh">
+<p>Date</p></th>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p>Product Manager</p></td>
+<td class=3D"confluenceTd">
+<p>[Name]</p></td>
+<td class=3D"confluenceTd">
+<p></p></td>
+<td class=3D"confluenceTd">
+<p></p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p>Engineering Lead</p></td>
+<td class=3D"confluenceTd">
+<p>[Name]</p></td>
+<td class=3D"confluenceTd">
+<p></p></td>
+<td class=3D"confluenceTd">
+<p></p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p>Design Lead</p></td>
+<td class=3D"confluenceTd">
+<p>[Name]</p></td>
+<td class=3D"confluenceTd">
+<p></p></td>
+<td class=3D"confluenceTd">
+<p></p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p>Executive Sponsor</p></td>
+<td class=3D"confluenceTd">
+<p>[Name]</p></td>
+<td class=3D"confluenceTd">
+<p></p></td>
+<td class=3D"confluenceTd">
+<p></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id=3D"PRDTemplate-Appendices">Appendices</h2>
+<h3 id=3D"PRDTemplate-AppendixA:[AdditionalInformation]">Appendix A: [Addit=
+ional Information]</h3>
+<p>[Additional documentation as needed]</p>
+<h3 id=3D"PRDTemplate-AppendixB:[ResearchData]">Appendix B: [Research Data]=
+</h3>
+<p>[Supporting research data]</p>
+<hr>
+    </div>
+</body>
+</html>
+------=_Part_30_615623639.1772081322851--

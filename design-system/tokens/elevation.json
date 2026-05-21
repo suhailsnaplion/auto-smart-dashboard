@@ -1,0 +1,44 @@
+{
+  "elevation": {
+    "0": {
+      "value": "none",
+      "type": "boxShadow",
+      "description": "Flat — no shadow"
+    },
+    "1": {
+      "value": "0px 1px 2px rgba(9, 30, 66, 0.08), 0px 0px 1px rgba(9, 30, 66, 0.10)",
+      "type": "boxShadow",
+      "description": "Cards, dropdowns (resting)"
+    },
+    "2": {
+      "value": "0px 2px 4px rgba(9, 30, 66, 0.10), 0px 0px 1px rgba(9, 30, 66, 0.12)",
+      "type": "boxShadow",
+      "description": "Cards (hover), inline dialogs"
+    },
+    "3": {
+      "value": "0px 4px 8px rgba(9, 30, 66, 0.12), 0px 0px 1px rgba(9, 30, 66, 0.14)",
+      "type": "boxShadow",
+      "description": "Modals, drawers, sticky headers"
+    },
+    "4": {
+      "value": "0px 8px 16px rgba(9, 30, 66, 0.14), 0px 0px 1px rgba(9, 30, 66, 0.16)",
+      "type": "boxShadow",
+      "description": "Popovers, tooltips"
+    },
+    "5": {
+      "value": "0px 16px 32px rgba(9, 30, 66, 0.18), 0px 0px 1px rgba(9, 30, 66, 0.20)",
+      "type": "boxShadow",
+      "description": "Full-screen overlays"
+    }
+  },
+  "zIndex": {
+    "base":      { "value": "0",    "type": "zIndex" },
+    "raised":    { "value": "10",   "type": "zIndex" },
+    "dropdown":  { "value": "100",  "type": "zIndex" },
+    "sticky":    { "value": "200",  "type": "zIndex" },
+    "overlay":   { "value": "300",  "type": "zIndex" },
+    "modal":     { "value": "400",  "type": "zIndex" },
+    "toast":     { "value": "500",  "type": "zIndex" },
+    "tooltip":   { "value": "600",  "type": "zIndex" }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "servers": {
+    "atlassian": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "mcp-atlassian"],
+      "env": {
+        "JIRA_URL": "https://htmedia.atlassian.net",
+        "JIRA_USERNAME": "${env:ATLASSIAN_EMAIL}",
+        "JIRA_API_TOKEN": "${env:ATLASSIAN_API_TOKEN}",
+        "CONFLUENCE_URL": "https://htmedia.atlassian.net",
+        "CONFLUENCE_USERNAME": "${env:ATLASSIAN_EMAIL}",
+        "CONFLUENCE_API_TOKEN": "${env:ATLASSIAN_API_TOKEN}",
+        "ATLASSIAN_BASE_URL": "https://htmedia.atlassian.net",
+        "ATLASSIAN_EMAIL": "${env:ATLASSIAN_EMAIL}",
+        "ATLASSIAN_API_TOKEN": "${env:ATLASSIAN_API_TOKEN}"
+
+      }
+    },
+    "perplexity": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@perplexity-ai/mcp-server"],
+      "env": {
+        "PERPLEXITY_API_KEY": "${env:PERPLEXITY_API_KEY}"
+      }
+    },
+    "openai": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "openai-mcp-server"],
+      "env": {
+        "OPENAI_API_KEY": "${env:OPENAI_API_KEY}"
+      }
+    },
+    "puppeteer": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-puppeteer"]
+    },
+    "figma": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "figma-mcp"],
+      "env": {
+        "FIGMA_API_KEY": "${env:FIGMA_API_TOKEN}"
+      }
+    },
+    "playwright": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp@latest"]
+    }
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "feature": "ePaper Platform — HT Media",
+  "prd_source": "PRD-EPAPER-v1.0.md",
+  "generated_at": "2026-03-03T09:47:26Z",
+  "platforms": ["Web Desktop (1440px)", "MWeb (768px)", "MWeb (375px)", "Android App", "iOS App"],
+  "personas": [
+    "Ramu — Daily Reader, 45, Lucknow, Hindi",
+    "Priya — Urban Professional, 32, Delhi",
+    "Vikram — NRI/Diaspora, 55, USA",
+    "Aarti — Student/Budget, 22, Patna"
+  ],
+  "flows": [
+    {
+      "id": "flow-1",
+      "name": "First-Time User — Free Tier",
+      "persona": "Aarti — Student/Budget, 22, Patna",
+      "entry": "App launch / ePaper URL",
+      "goal": "Read news within free-tier limit or watch ad to unlock more",
+      "steps": [
+        {
+          "step": 1,
+          "screen": "Splash / Entry Screen",
+          "action": "App/page launches — geo-IP detects location",
+          "transition": "replace",
+          "next": "ePaper Reader — Main",
+          "error_path": "Splash / Entry Screen (no network — show error)"
+        },
+        {
+          "step": 2,
+          "screen": "ePaper Reader — Main",
+          "action": "Default edition front page loads, thumbnail strip shown",
+          "transition": "push",
+          "next": "ePaper Reader — Main (subsequent pages)",
+          "error_path": "ePaper Reader — Main (skeleton loader on slow network)"
+        },
+        {
+          "step": 3,
+          "screen": "ePaper Reader — Main (pages 1–8)",
+          "action": "User swipes left/right through pages (free limit: 8)",
+          "transition": "swipe",
+          "next": "Paywall Modal",
+          "error_path": null
+        },
+        {
+          "step": 4,
+          "screen": "Paywall Modal",
+          "action": "Paywall triggers after page 8 — user sees: Login | Subscribe | Watch Ad",
+          "transition": "modal",
+          "next_on_login": "Login / SSO Screen",
+          "next_on_subscribe": "Subscription Plans Screen",
+          "next_on_watch_ad": "ePaper Reader — Main (5 bonus pages)",
+          "error_path": "Paywall Modal (ad failed to load — retry)"
+        },
+        {
+          "step": 5,
+          "screen": "ePaper Reader — Main (ad-unlocked pages)",
+          "action": "User reads 5 more pages after rewarded ad",
+          "transition": "replace",
+          "next": "Paywall Modal (subscribe CTA only)",
+          "error_path": null
+        }
+      ]
+    },
+    {
+      "id": "flow-2",
+      "name": "Returning Subscriber — Full Access",
+      "persona": "Vikram — NRI/Diaspora, 55, USA",
+      "entry": "App launch / ePaper URL (SSO token active)",
+      "goal": "Read today's edition and access archive",
+      "steps": [
+        {
+          "step": 1,
+          "screen": "Splash / Entry Screen",
+          "action": "App launches, SSO token validated silently",
+          "transition": "replace",
+          "next": "ePaper Reader — Main",
+          "error_path": "Login / SSO Screen (token expired)"
+        },
+        {
+          "step": 2,
+          "screen": "ePaper Reader — Main",
+          "action": "Last-read edition auto-loads (full access, all pages)",
+          "transition": "push",
+          "next": "ePaper Reader — Main (navigate pages)",
+          "error_path": null
+        },
+        {
+          "step": 3,
+          "screen": "Hamburger Menu / Side Nav",
+          "action": "User taps hamburger — navigates to 'Old Dates'",
+          "transition": "overlay",
+          "next": "Date Picker / Archive Browser",
+          "error_path": null
+        },
+        {
+          "step": 4,
+          "screen": "Date Picker / Archive Browser",
+          "action": "User selects a past date — edition loads",
+          "transition": "push",
+          "next": "ePaper Reader — Main (past edition)",
+          "error_path": "Date Picker / Archive Browser (date unavailable — show error)"
+        }
+      ]
+    },
+    {
+      "id": "flow-3",
+      "name": "Edition Discovery & City Selection",
+      "persona": "Ramu — Daily Reader, 45, Lucknow, Hindi",
+      "entry": "ePaper Reader — Main (wrong edition loaded)",
+      "goal": "Switch to Lucknow Hindi edition",
+      "steps": [
+        {
+          "step": 1,
+          "screen": "ePaper Reader — Main",
+          "action": "User taps edition selector button in toolbar",
+          "transition": "slide-up",
+          "next": "Edition Selector Drawer",
+          "error_path": null
+        },
+        {
+          "step": 2,
+          "screen": "Edition Selector Drawer",
+          "action": "Drawer opens — favourites shown first, search box focused",
+          "transition": "drawer",
+          "next": "Edition Selector Drawer (filtered)",
+          "error_path": null
+        },
+        {
+          "step": 3,
+          "screen": "Edition Selector Drawer (filtered)",
+          "action": "User types 'लखनऊ' or 'Lucknow' — filtered results shown",
+          "transition": "inline filter",
+          "next": "ePaper Reader — Main (Lucknow edition)",
+          "error_path": "Edition Selector Drawer (no results — suggest nearest)"
+        },
+        {
+          "step": 4,
+          "screen": "ePaper Reader — Main (Lucknow edition)",
+          "action": "Drawer closes, Lucknow front page loads from page 1",
+          "transition": "replace",
+          "next": null,
+          "error_path": "ePaper Reader — Main (edition not found)"
+        }
+      ]
+    },
+    {
+      "id": "flow-4",
+      "name": "Clip & Share Article",
+      "persona": "Priya — Urban Professional, 32, Delhi",
+      "entry": "ePaper Reader — Main (reading an article)",
+      "goal": "Share a clipped article to WhatsApp",
+      "steps": [
+        {
+          "step": 1,
+          "screen": "ePaper Reader — Main",
+          "action": "User taps 'Clip' icon in toolbar",
+          "transition": "overlay",
+          "next": "Clip & Share Modal",
+          "error_path": null
+        },
+        {
+          "step": 2,
+          "screen": "Clip & Share Modal",
+          "action": "Selection rectangle appears — user drags to select article area",
+          "transition": "inline tool",
+          "next": "Clip & Share Modal (preview)",
+          "error_path": "Clip & Share Modal (selection too small — show hint)"
+        },
+        {
+          "step": 3,
+          "screen": "Clip & Share Modal (preview)",
+          "action": "Preview of clipped image shown — options: Save | Share | Cancel",
+          "transition": "inline",
+          "next_on_share": "Platform share sheet (WhatsApp / FB / Twitter / Copy Link)",
+          "next_on_save": "ePaper Reader — Main (saved confirmation toast)",
+          "error_path": "Clip & Share Modal (save failed — storage full)"
+        }
+      ]
+    },
+    {
+      "id": "flow-5",
+      "name": "Subscribe / Upgrade",
+      "persona": "Priya — Urban Professional, 32, Delhi",
+      "entry": "Paywall Modal",
+      "goal": "Purchase a subscription plan",
+      "steps": [
+        {
+          "step": 1,
+          "screen": "Paywall Modal",
+          "action": "User taps 'Subscribe' button",
+          "transition": "push",
+          "next": "Subscription Plans Screen",
+          "error_path": null
+        },
+        {
+          "step": 2,
+          "screen": "Subscription Plans Screen",
+          "action": "User views 3-month / 6-month / 1-year plans, selects preferred plan",
+          "transition": "push",
+          "next": "Payment Gateway (external)",
+          "error_path": "Subscription Plans Screen (payment failed — retry)"
+        },
+        {
+          "step": 3,
+          "screen": "ePaper Reader — Main (subscriber)",
+          "action": "Payment success → full access unlocked, subscriber badge shown",
+          "transition": "replace",
+          "next": null,
+          "error_path": null
+        }
+      ]
+    }
+  ]
+}

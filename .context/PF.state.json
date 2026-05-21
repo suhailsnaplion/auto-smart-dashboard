@@ -1,0 +1,211 @@
+{
+  "board": {
+    "key": "PF",
+    "name": "Personal Finance",
+    "url": "https://htmedia.atlassian.net/jira/software/projects/PF/boards"
+  },
+  "session": {
+    "last_active": "2026-02-26T06:05:00Z",
+    "last_user": "tarun.kumar@htdigital.in",
+    "session_count": 1
+  },
+  "handoff": {
+    "last_action": "Board intelligence scan completed",
+    "status": "awaiting_input",
+    "next_step": "Ask user whether they have an existing Jira Epic on PF board or want to create a new one. Then proceed to PRD generation or Jira readiness check.",
+    "blocked_reason": null
+  },
+  "active_work": {
+    "epic_key": null,
+    "epic_title": null,
+    "prd_status": "not_started",
+    "prd_confluence_url": null,
+    "jira_readiness_score": null,
+    "jira_readiness_status": "not_checked"
+  },
+  "brd_references": {
+    "brd_input_summary": null,
+    "keywords_extracted": [],
+    "jira_references": [],
+    "confluence_references": [],
+    "user_exclusions": [],
+    "deep_read_completed": [],
+    "saved_at": null,
+    "brd_scope": {
+      "success_criteria": [],
+      "target_personas": [],
+      "platform_scope": {
+        "platforms": [],
+        "tenants": []
+      },
+      "out_of_scope": [],
+      "business_context": null,
+      "approvers": [],
+      "design_artifacts": null,
+      "confirmed_at": null
+    }
+  },
+  "decisions": [],
+  "pending_actions": [
+    {
+      "id": 1,
+      "action": "Resolve PF-4702: OTP screen widget disposed crash (73 crashes)",
+      "owner": "tech team",
+      "priority": "high",
+      "due": null
+    },
+    {
+      "id": 2,
+      "action": "Resolve PF-4701: Image codec crash on invalid URLs (120 crashes)",
+      "owner": "tech team",
+      "priority": "high",
+      "due": null
+    },
+    {
+      "id": 3,
+      "action": "Resolve PF-4700: DLG loan offer card NPE crash (239 crashes)",
+      "owner": "tech team",
+      "priority": "high",
+      "due": null
+    },
+    {
+      "id": 4,
+      "action": "Confirm Engineering Lead for PF board",
+      "owner": "tarun.kumar@htdigital.in",
+      "priority": "medium",
+      "due": null
+    },
+    {
+      "id": 5,
+      "action": "Confirm Design Lead for PF board",
+      "owner": "tarun.kumar@htdigital.in",
+      "priority": "medium",
+      "due": null
+    }
+  ],
+  "stakeholders": {
+    "product_manager": "tarun.kumar@htdigital.in",
+    "engineering_lead": null,
+    "design_lead": null,
+    "executive_sponsor": null
+  },
+  "intelligence": {
+    "scanned_at": "2026-02-26T06:05:00Z",
+    "product_areas": [
+      "Credit Products (Credit Saison, Credit Builder, Credit Card)",
+      "Mint Money App & Web",
+      "Road Side Assistance",
+      "SEO (Livemint Money)",
+      "ABND Product",
+      "Stashfin Integration"
+    ],
+    "active_epics": [
+      {
+        "key": "PF-4625",
+        "title": "Road Side Assistance on MM Web",
+        "status": "In Dev"
+      },
+      {
+        "key": "PF-4052",
+        "title": "Credit Saison Integration",
+        "status": "Ready For Release"
+      },
+      {
+        "key": "PF-3744",
+        "title": "MM - Credit Builder Loyalty",
+        "status": "Blocked"
+      },
+      {
+        "key": "PF-4058",
+        "title": "Livemint Money SEO Tasks",
+        "status": "Open"
+      },
+      {
+        "key": "PF-2209",
+        "title": "Credit Builder on Mint Money App",
+        "status": "Open"
+      },
+      {
+        "key": "PF-3602",
+        "title": "Mintmoney backend integration support",
+        "status": "Open"
+      }
+    ],
+    "ac_format": "to_be_determined",
+    "ac_min_count": 2,
+    "recurring_user_types": [
+      "Mint Money app user",
+      "web user",
+      "credit user",
+      "loan applicant"
+    ],
+    "nfr_baselines": {
+      "performance": [
+        "App performance optimisation in progress (PF-4709)",
+        "Crashlytics monitoring active \u2014 top 8 crashes being fixed (PF-4717)"
+      ],
+      "analytics": [
+        "ECHO events framework in use (PF-4619)",
+        "Event tracking on Credit Builder features"
+      ],
+      "compatibility": [
+        "Flutter/Native App (iOS + Android)",
+        "MWeb \u2014 Mint Money (LM domain)",
+        "MM_App label used for app-specific tickets"
+      ]
+    },
+    "sprint_labels": [
+      "Dec_H1_2025",
+      "Dec_H2_2025",
+      "JAN_H1_2026",
+      "jan_h2_2026",
+      "Feb_H1_2026",
+      "Feb_H2_2026",
+      "MM_App"
+    ],
+    "active_feature_areas": [
+      "Credit Products",
+      "Mint Money App Performance",
+      "SEO",
+      "Road Side Assistance",
+      "ECHO Analytics"
+    ],
+    "risk_areas": [
+      "3 active high-priority crash bugs (PF-4700, PF-4701, PF-4702) \u2014 may block new feature releases",
+      "PF-3744 Credit Builder Loyalty is Blocked \u2014 dependency risk for related features"
+    ],
+    "open_blockers": [
+      "PF-4702: OTP screen crash \u2014 73 crashes active",
+      "PF-4701: Image codec crash \u2014 120 crashes active",
+      "PF-4700: DLG loan card NPE crash \u2014 239 crashes active",
+      "PF-3744: Credit Builder Loyalty blocked"
+    ],
+    "stakeholders_detected": {
+      "engineering_lead": null,
+      "design_lead": null
+    },
+    "components": [],
+    "labels": [
+      "Dec_H1_2025",
+      "Dec_H2_2025",
+      "Feb_H1_2026",
+      "Feb_H2_2026",
+      "JAN_H1_2026",
+      "MM_App",
+      "jan_h2_2026",
+      "jan_h2_plan_26"
+    ]
+  },
+  "competitive_research": {
+    "feature": null,
+    "competitors_evaluated": [],
+    "urls_scraped": [],
+    "perplexity_queries": [],
+    "key_findings": null,
+    "differentiation_opportunities": [],
+    "saved_at": null,
+    "rounds_completed": 0,
+    "human_approved": false,
+    "approved_at": null
+  }
+}

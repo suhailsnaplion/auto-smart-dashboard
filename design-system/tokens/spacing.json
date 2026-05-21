@@ -1,0 +1,31 @@
+{
+  "spacing": {
+    "0":  { "value": "0px",   "type": "spacing" },
+    "1":  { "value": "4px",   "type": "spacing", "description": "Micro — icon gaps, tight padding" },
+    "2":  { "value": "8px",   "type": "spacing", "description": "XS — compact elements" },
+    "3":  { "value": "12px",  "type": "spacing", "description": "S — small padding" },
+    "4":  { "value": "16px",  "type": "spacing", "description": "M — default padding" },
+    "5":  { "value": "20px",  "type": "spacing" },
+    "6":  { "value": "24px",  "type": "spacing", "description": "L — section padding" },
+    "8":  { "value": "32px",  "type": "spacing", "description": "XL — large gaps" },
+    "10": { "value": "40px",  "type": "spacing" },
+    "12": { "value": "48px",  "type": "spacing", "description": "2XL — section breaks" },
+    "16": { "value": "64px",  "type": "spacing", "description": "3XL — page sections" },
+    "20": { "value": "80px",  "type": "spacing" },
+    "24": { "value": "96px",  "type": "spacing" },
+    "32": { "value": "128px", "type": "spacing", "description": "Hero spacing" }
+  },
+  "layout": {
+    "gutter": {
+      "desktop": { "value": "24px", "type": "spacing" },
+      "tablet":  { "value": "16px", "type": "spacing" },
+      "mobile":  { "value": "16px", "type": "spacing" }
+    },
+    "margin": {
+      "desktop": { "value": "80px", "type": "spacing" },
+      "tablet":  { "value": "32px", "type": "spacing" },
+      "mobile":  { "value": "16px", "type": "spacing" }
+    },
+    "max-width": { "value": "1280px", "type": "sizing" }
+  }
+}

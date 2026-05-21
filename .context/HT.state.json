@@ -1,0 +1,98 @@
+{
+  "board": {
+    "key": "HT",
+    "name": "Hindustan Times",
+    "url": "https://htmedia.atlassian.net/jira/software/projects/HT/boards"
+  },
+  "session": {
+    "started": "2026-02-26T10:49:50Z",
+    "user": "tarun.kumar@htdigital.in",
+    "user_display_name": "Tarun Kumar",
+    "account_id": "6353c333fe5ff375235937b0"
+  },
+  "handoff": {
+    "status": "completed",
+    "current_step": "done",
+    "next_step": "Create Jira Epic in HT board and link Confluence PRD"
+  },
+  "intelligence": null,
+  "active_work": {
+    "prd_id": "PRD-PNOTIF-1.0",
+    "prd_title": "Personalized Notification System for App",
+    "prd_status": "published",
+    "confluence_url": "https://htmedia.atlassian.net/wiki/spaces/SUB/pages/1528365063",
+    "jira_epic": null
+  },
+  "brd_references": {
+    "jira": [
+      {"key": "HH-25728", "type": "Epic", "board": "HH", "summary": "LH: MoEngage notification script integration", "status": "Open"},
+      {"key": "HH-24889", "type": "Task", "board": "HH", "summary": "LH App: Notification detail + bottom nav", "status": "Open"},
+      {"key": "HH-24765", "type": "Task", "board": "HH", "summary": "Loyalty Nudges on LH App", "status": "In Progress"},
+      {"key": "HH-25575", "type": "Story", "board": "HH", "summary": "Need description in notification API", "status": "In Dev"},
+      {"key": "HH-25546", "type": "Task", "board": "HH", "summary": "LH App: Notification Listing", "status": "In Dev"},
+      {"key": "LM-36438", "type": "Task", "board": "LM", "summary": "Enable iZooto notifications on site", "status": "Released"},
+      {"key": "LMAPP-11229", "type": "Task", "board": "LMAPP", "summary": "Notification Testing for MoE", "status": "Closed"},
+      {"key": "LMAPP-11244", "type": "Story", "board": "LMAPP", "summary": "Title-Only Notifications Not Fully Visible", "status": "Released"},
+      {"key": "LMAPP-11245", "type": "Story", "board": "LMAPP", "summary": "Gap Between Notification Logo and App Icon", "status": "Closed"},
+      {"key": "LMAPP-11202", "type": "Story", "board": "LMAPP", "summary": "Remove Capitalization for Personalized API", "status": "Closed"}
+    ],
+    "confluence": [
+      {"page_id": "977141932", "space": "VEP", "title": "Notification Service HLD/LLD"},
+      {"page_id": "1334444050", "space": "DPS", "title": "Notifications across Apps PRD"},
+      {"page_id": "1416298498", "space": "MMA", "title": "Instant Notification Service TRD"},
+      {"page_id": "1390215171", "space": "MMA", "title": "Notification Service TRD/LLD"},
+      {"page_id": "487096387", "space": "TEC", "title": "Onboard Tenant for Notification via WebEngage"},
+      {"page_id": "44204094", "space": "MA", "title": "LM iOS Notification Center PoC"},
+      {"page_id": "1429667901", "space": "AC", "title": "Story Page Redesign for Engagement"},
+      {"page_id": "990412804", "space": "AP", "title": "AI Content Curator"}
+    ],
+    "brd_scope": {
+      "feature_name": "Personalized Notification System",
+      "platform": "Apps (Android + iOS)",
+      "sites": ["HT", "LH"],
+      "owner": "Abhishek",
+      "approvers": ["TBD — Engineering Head", "TBD — Product Head"],
+      "build_approach": "Greenfield — design from scratch",
+      "delivery_provider": "MoEngage",
+      "ui_designs_required": true,
+      "design_status": "[TBD — Awaiting Design]"
+    }
+  },
+  "competitive_research": {
+    "sources": [
+      "Pugpig — The Art of the Nudge: Perfecting Push in 2025",
+      "Refact.co — Push Notifications in News Media: Strategies and Benchmarks",
+      "MoEngage — Push Notification Best Practices 2025",
+      "nGrow.ai — Hyper-Personalization for Push Notifications",
+      "Braze — Push Notification Best Practices Guide"
+    ],
+    "key_findings": [
+      "Granular user segmentation (demographics, behavior, location, device) raises open rates by up to 40%",
+      "Preference centers reduce opt-outs and boost relevancy",
+      "AI/ML recommendation engines for content-notification matching",
+      "Event-based behavioral triggers (topic follow, read patterns, inactivity winback)",
+      "A/B testing of headlines, timing, frequency, and rich media formats",
+      "Time-zone and user-activity-based scheduling",
+      "Rich notifications (images, polls, carousels) outperform plain text"
+    ]
+  },
+  "decisions": [
+    {"id": "D1", "decision": "Greenfield system — independent of existing notification services", "rationale": "User chose to design from scratch"},
+    {"id": "D2", "decision": "Apps only (Android + iOS) — no web", "rationale": "User scope selection"},
+    {"id": "D3", "decision": "HT + LH sites only", "rationale": "User scope selection"},
+    {"id": "D4", "decision": "MoEngage as delivery provider", "rationale": "Already integrated in some apps"},
+    {"id": "D5", "decision": "UI designs required — marked TBD in PRD", "rationale": "User confirmed design work needed"},
+    {"id": "D6", "decision": "Owner: Abhishek", "rationale": "User confirmed"}
+  ],
+  "pending_actions": [
+    {"id": "PA1", "action": "Create Jira Epic in HT board", "status": "pending", "blocker": "PRD approval"},
+    {"id": "PA2", "action": "Obtain Engineering Head name for approvers", "status": "pending"},
+    {"id": "PA3", "action": "Obtain Product Head name for approvers", "status": "pending"},
+    {"id": "PA4", "action": "Commission UI/UX designs for notification preference center, inbox, in-app cards", "status": "pending"},
+    {"id": "PA5", "action": "Run Board Intelligence Scan for HT", "status": "pending"}
+  ],
+  "stakeholders": [
+    {"name": "Abhishek", "role": "PRD Owner"},
+    {"name": "Tarun Kumar", "role": "Agent Operator / PM"}
+  ]
+}

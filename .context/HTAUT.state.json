@@ -1,0 +1,426 @@
+{
+  "board": {
+    "key": "HTAUT",
+    "name": "htauto",
+    "url": "https://htmedia.atlassian.net/jira/software/projects/HTAUT/boards"
+  },
+  "session": {
+    "last_active": "2026-04-22T12:00:00Z",
+    "last_user": "mohd.suhail@htdigital.in",
+    "session_count": 2
+  },
+  "handoff": {
+    "last_action": "19 Jira stories created under HTAUT-10643 (HTAUT-10644 to HTAUT-10662). Labels: ai-generated, copilot-authored, pm-agent, PM_agent, prd-generated, voice-ai-companion.",
+    "status": "completed",
+    "next_step": "All tickets created. Next: assign stories to sprint with Engineering lead Kishan; resolve 5 open ACTION REQUIRED items (Legal consent FR11.1, SarvamAI SLA, URL mapping API, WhatsApp API, VS URL pattern); Design to start wireframes for §5.2 (HTAUT-10658 not assigned yet).",
+    "blocked_reason": null
+  },
+  "active_work": {
+    "epic_key": "HTAUT-10643",
+    "epic_title": "Voice AI Companion — Expert voice assistant for auto.hindustantimes.com",
+    "prd_status": "published",
+    "prd_confluence_url": "https://htmedia.atlassian.net/wiki/spaces/AF/pages/1647476737/PRD+Voice+AI+Companion+Expert+HT+Auto+v1.0",
+    "jira_readiness_score": null,
+    "jira_readiness_status": "not_checked",
+    "jira_epic_url": "https://htmedia.atlassian.net/browse/HTAUT-10643",
+    "jira_epic_created_at": "2026-04-22T12:00:00Z",
+    "child_stories": [
+      "HTAUT-10644",
+      "HTAUT-10645",
+      "HTAUT-10646",
+      "HTAUT-10647",
+      "HTAUT-10648",
+      "HTAUT-10649",
+      "HTAUT-10650",
+      "HTAUT-10651",
+      "HTAUT-10652",
+      "HTAUT-10653",
+      "HTAUT-10654",
+      "HTAUT-10655",
+      "HTAUT-10656",
+      "HTAUT-10657",
+      "HTAUT-10658",
+      "HTAUT-10659",
+      "HTAUT-10660",
+      "HTAUT-10661",
+      "HTAUT-10662"
+    ]
+  },
+  "brd_references": {
+    "brd_input_summary": "Voice AI Companion (\"Expert\") for auto.hindustantimes.com — browser STT + SarvamAI TTS + RAG/OpenAI responses + intent-powered auto-navigation + bottom sheet fallback + lead capture + WhatsApp integration + call analytics + quality scoring. Web only, HT Auto tenant.",
+    "keywords_extracted": [
+      "voice AI",
+      "AI companion",
+      "RAG",
+      "OpenAI",
+      "SarvamAI",
+      "STT",
+      "TTS",
+      "lead capture",
+      "intent navigation",
+      "call analytics",
+      "quality score",
+      "bottom sheet",
+      "WhatsApp integration",
+      "multi-language",
+      "data pipeline"
+    ],
+    "jira_references": [
+      {
+        "key": "HTAUT-10135",
+        "title": "Storing intent and purchase data in one place",
+        "type": "Story",
+        "status": "In QA",
+        "url": "https://htmedia.atlassian.net/browse/HTAUT-10135",
+        "relevance": "Dependency — unified intent data store; voice call intents written here",
+        "include_in_prd": true
+      },
+      {
+        "key": "HTAUT-10136",
+        "title": "User Interest & Purchase Intent Storage + Recording Validation",
+        "type": "Story",
+        "status": "In QA",
+        "url": "https://htmedia.atlassian.net/browse/HTAUT-10136",
+        "relevance": "Dependency — intent recording layer that voice bot reads and writes",
+        "include_in_prd": true
+      },
+      {
+        "key": "HTAUT-10181",
+        "title": "Lead Nurturing & Verification Flow – (CPL)",
+        "type": "Story",
+        "status": "In Dev",
+        "url": "https://htmedia.atlassian.net/browse/HTAUT-10181",
+        "relevance": "Integration — voice-captured leads must flow into CPL lead pipeline",
+        "include_in_prd": true
+      },
+      {
+        "key": "HTAUT-8860",
+        "title": "Integration Auto Lead Form SDK on LM",
+        "type": "Story",
+        "status": "Ready For Release",
+        "url": "https://htmedia.atlassian.net/browse/HTAUT-8860",
+        "relevance": "Dependency — lead schema must be compatible with Lead Form SDK",
+        "include_in_prd": true
+      },
+      {
+        "key": "HTAUT-10339",
+        "title": "KT — AI Agent",
+        "type": "Story",
+        "status": "In Dev",
+        "url": "https://htmedia.atlassian.net/browse/HTAUT-10339",
+        "relevance": "Related — existing AI agent KT; check for architecture overlap with voice layer",
+        "include_in_prd": true
+      }
+    ],
+    "confluence_references": [
+      {
+        "title": "PRD - Voice AI Support Agent - v1.0",
+        "space": "AF",
+        "url": "https://htmedia.atlassian.net/wiki/spaces/AF/pages/1599602720",
+        "relevance": "Architecture patterns for voice AI — §1.3 Reference",
+        "include_in_prd": true
+      },
+      {
+        "title": "Voice AI - Claude 7-Day Blueprint",
+        "space": "AF",
+        "url": "https://htmedia.atlassian.net/wiki/spaces/AF/pages/1600159786",
+        "relevance": "Implementation blueprint — §7.2 Dependencies",
+        "include_in_prd": true
+      },
+      {
+        "title": "AskHT Search Process Overview",
+        "space": "EL",
+        "url": "https://htmedia.atlassian.net/wiki/spaces/EL/pages/1572634625",
+        "relevance": "RAG pipeline reference — §7.2 Dependencies",
+        "include_in_prd": true
+      },
+      {
+        "title": "PRD – HT Auto Interactive Battery Exploded View (EV Bikes)",
+        "space": "DPS",
+        "url": "https://htmedia.atlassian.net/wiki/spaces/DPS/pages/1603895304",
+        "relevance": "Bottom sheet UI design pattern reference — §5.3 Design",
+        "include_in_prd": true
+      },
+      {
+        "title": "Data Platform",
+        "space": "EL",
+        "url": "https://htmedia.atlassian.net/wiki/spaces/EL/pages/1491697746",
+        "relevance": "Data pipeline architecture — §7.2 Dependencies",
+        "include_in_prd": true
+      }
+    ],
+    "user_exclusions": [],
+    "deep_read_completed": [],
+    "brd_scope": {
+      "success_criteria": [
+        "Voice-captured leads generated per month — primary success metric (no prior baseline; target ≥500/month set post-beta)",
+        "Average Session Duration: increase from 100s baseline to ≥180s (80% uplift)",
+        "Bounce rate: reduce from 40% baseline to ≤30% (25% reduction)",
+        "Primary CTA CTR: increase from 1.5% baseline to ≥3.0% (100% uplift)"
+      ],
+      "target_personas": [
+        "Active Buyer — evaluating specific vehicle for purchase; asks price, specs, offers, dealers via voice; highest intent",
+        "Auto Enthusiast — follows launches and comparisons; uses voice to explore and compare models",
+        "Casual Explorer — browsing content; low intent; voice discovery may convert to lead"
+      ],
+      "platform_scope": {
+        "platforms": [
+          "Web",
+          "MWeb"
+        ],
+        "tenants": [
+          "HT Auto"
+        ]
+      },
+      "user_research_data": {
+        "status": "provided",
+        "data_points": [
+          "Current Average Session Duration: 100 seconds",
+          "Current Bounce Rate: 40%",
+          "Current Primary CTA CTR: 1.5%"
+        ],
+        "source": "Product analytics — provided by PM (Mohd Suhail) on 2026-04-22",
+        "collected_at": "2026-04-22"
+      },
+      "out_of_scope": [
+        "Human agent escalation / live handoff to real person",
+        "Native iOS/Android app",
+        "WhatsApp as primary voice channel (WhatsApp send-details is a trigger only)",
+        "Vehicle marketplace / inventory integration",
+        "Personalised recommendations based on browsing history (v1.1)"
+      ],
+      "business_context": "User research revealed HT Auto users need expert guidance when evaluating vehicles. AI can replicate expert advisory experience at scale, improving engagement and generating qualified auto purchase leads.",
+      "approvers": [
+        "mohd.suhail@htdigital.in"
+      ],
+      "design_artifacts": null,
+      "confirmed_at": "2026-04-22T10:00:00Z"
+    },
+    "saved_at": "2026-04-22T10:00:00Z"
+  },
+  "competitive_research": {
+    "feature": "HT Auto Chatbot — RAG-based conversational AI with intent scoring and lead capture",
+    "rounds_completed": 1,
+    "competitors_evaluated": [
+      "CarDekho",
+      "CarWale",
+      "BikeWale",
+      "Cars24",
+      "HT Auto (current state)"
+    ],
+    "urls_scraped": [
+      "https://www.cardekho.com",
+      "https://www.carwale.com",
+      "https://www.bikewale.com",
+      "https://www.cars24.com",
+      "https://auto.hindustantimes.com"
+    ],
+    "perplexity_queries": [],
+    "key_findings": "No Indian auto portal has deployed a full RAG-based conversational chatbot with real-time intent scoring. CarDekho has a search bar with AI-like placeholder text but no chat interface. CarWale uses structured filters and search. Cars24/Spinny focus on used car transactions with call-CTAs. BikeWale is purely content/filter-driven. HT Auto currently has no chat UI at all — strong first-mover opportunity.",
+    "differentiation_opportunities": [
+      "First Indian auto media portal to offer RAG-powered conversational AI — significant editorial credibility advantage over pure marketplaces",
+      "Intent scoring layer (0-100) is not present on any competitor — unique lead qualification signal for advertisers and dealers",
+      "Conversation-first lead capture vs. form-first (all competitors use static lead forms) — lower friction, higher conversion potential",
+      "HT Auto's editorial content depth (reviews, comparisons, launch news) gives RAG better retrieval quality than marketplace-only competitors",
+      "Suggested prompts + vehicle cards in chat = guided discovery that no competitor offers in conversational format"
+    ],
+    "human_approved": true,
+    "approved_at": "2026-03-10T17:00:00Z",
+    "saved_at": "2026-03-10T17:00:00Z"
+  },
+  "intelligence": {
+    "scanned_at": "2026-03-10T16:30:00Z",
+    "total_issues_indexed": 100,
+    "issue_type_breakdown": {
+      "Task": 17,
+      "Sub-task": 39,
+      "Story": 36,
+      "Bug": 6,
+      "Improvement": 1,
+      "Epic": 1
+    },
+    "status_breakdown": {
+      "In Dev": 14,
+      "Open": 39,
+      "Ready For QA": 2,
+      "Resolved": 1,
+      "To Be Code Reviewed": 4,
+      "In QA": 7,
+      "In Progress": 1,
+      "Closed": 19,
+      "On Hold": 2,
+      "Ready For UAT": 1,
+      "Released": 5,
+      "Verified": 3,
+      "Ready For Release": 1,
+      "Reopened": 1
+    },
+    "active_epics": [
+      "HTAUT-10274",
+      "HTAUT-10105",
+      "HTAUT-10159",
+      "HTAUT-9776",
+      "HTAUT-9677",
+      "HTAUT-9629",
+      "HTAUT-9518",
+      "HTAUT-9462",
+      "HTAUT-9405",
+      "HTAUT-9326",
+      "HTAUT-9012",
+      "HTAUT-8428",
+      "HTAUT-8294",
+      "HTAUT-7800",
+      "HTAUT-7726"
+    ],
+    "open_blockers": [
+      "HTAUT-9776 (Core Web Vitals)",
+      "HTAUT-7726 (MongoDB Atlas Migration)"
+    ],
+    "sprint_labels": [
+      "Feb_H1_2026",
+      "Mar_H1_2026",
+      "Jan_H2_2026",
+      "Feb_H2_2026",
+      "Mar_H2_2026",
+      "Dec_H1_2025"
+    ],
+    "top_reporters": [
+      "Apurav Gupta ( Product - New Delhi )",
+      "Kishan",
+      "Mohd Suhail",
+      "Ayush Agarwal (Technology - New Delhi)",
+      "Prabhat Malik"
+    ],
+    "top_assignees": [
+      "Kishan",
+      "Prabhat Malik",
+      "Ayush Agarwal (Technology - New Delhi)",
+      "Pradeep Kumar",
+      "Deepak Sharma"
+    ],
+    "active_feature_areas": [
+      "auto-frontend",
+      "auto-api-service",
+      "lead-management",
+      "AI-agent",
+      "CMT-integration",
+      "commercial-vehicles",
+      "PDP",
+      "filter-pages"
+    ],
+    "nfr_baselines": {
+      "performance": "5xx error monitoring active; Redis/cache in use; P0/P1 priority bug labels",
+      "analytics": "Intent and purchase data storage in progress (HTAUT-10135/10136)",
+      "compatibility": "LM integration active (Auto_LM label); auto-frontend + auto-api-service components"
+    },
+    "ac_format": "bullet",
+    "ac_min_count": 2,
+    "recurring_user_types": [
+      "auto buyer",
+      "vehicle researcher",
+      "dealer lead"
+    ]
+  },
+  "decisions": [
+    {
+      "date": "2026-04-22",
+      "decision": "Voice AI Companion is a new PRD separate from the prior HT Auto Chatbot (text) PRD. Voice chat was explicitly out-of-scope in the text chatbot PRD. This PRD covers the full voice layer.",
+      "rationale": "User requested new PRD for voice feature. PRD-HT-AUTO-CHATBOT-v1.0.md (text chatbot) is a prior completed draft still awaiting its own approval separately."
+    },
+    {
+      "date": "2026-04-22",
+      "decision": "PRD-HTAUT-VOICE-AI-v1.0 approved and published to AF Confluence space under Voice AI - PRDs. Jira Epic HTAUT-10643 created.",
+      "rationale": "PM approved draft via chat confirmation."
+    },
+    {
+      "date": "2026-04-22",
+      "decision": "19 Jira stories created under HTAUT-10643 covering all 13 Phase 1 pillars. Labels include PM_agent per PM request.",
+      "rationale": "PM requested ticket generation for full project scope."
+    }
+  ],
+  "pending_actions": [
+    {
+      "id": 1,
+      "action": "Create Jira Epic for Voice AI Companion in HTAUT board — pending PRD approval",
+      "owner": "mohd.suhail@htdigital.in",
+      "priority": "high",
+      "due": null
+    },
+    {
+      "id": 2,
+      "action": "Get Confluence access for mohd.suhail@htdigital.in — contact Atlassian admin",
+      "owner": "mohd.suhail@htdigital.in",
+      "priority": "high",
+      "due": null
+    },
+    {
+      "id": 3,
+      "action": "Approve prior HT Auto Chatbot text PRD (PRD-HT-AUTO-CHATBOT-v1.0.md) — still pending from prior session",
+      "owner": "mohd.suhail@htdigital.in",
+      "priority": "medium",
+      "due": null
+    },
+    {
+      "id": 4,
+      "action": "Confirm SarvamAI API SLA and define TTS fallback provider",
+      "owner": "mohd.suhail@htdigital.in",
+      "priority": "high",
+      "due": null
+    },
+    {
+      "id": 5,
+      "action": "Confirm WhatsApp integration trigger API contract with engineering",
+      "owner": "mohd.suhail@htdigital.in",
+      "priority": "high",
+      "due": null
+    },
+    {
+      "id": 6,
+      "action": "Define OpenAI API cost budget for voice calls at scale",
+      "owner": "mohd.suhail@htdigital.in",
+      "priority": "high",
+      "due": null
+    },
+    {
+      "id": 10,
+      "action": "Legal sign-off on FR11.1 consent text",
+      "owner": "Legal team",
+      "priority": "high",
+      "due": null
+    },
+    {
+      "id": 11,
+      "action": "Engineering: confirm SarvamAI API SLA and key",
+      "owner": "Kishan",
+      "priority": "high",
+      "due": null
+    },
+    {
+      "id": 12,
+      "action": "Engineering: confirm URL mapping API availability (HTAUT-10339)",
+      "owner": "Kishan",
+      "priority": "high",
+      "due": null
+    },
+    {
+      "id": 13,
+      "action": "Design: produce wireframes for §5.2 (widget, modal, bottom sheet, specs card)",
+      "owner": "Design lead",
+      "priority": "high",
+      "due": null
+    },
+    {
+      "id": 14,
+      "action": "Approver sign-offs on PRD §8 (Engineering, Design, Executive Sponsor)",
+      "owner": "Mohd Suhail",
+      "priority": "medium",
+      "due": null
+    }
+  ],
+  "stakeholders": {
+    "product_manager": "mohd.suhail@htdigital.in",
+    "engineering_lead": "Kishan",
+    "design_lead": null,
+    "executive_sponsor": null
+  }
+}

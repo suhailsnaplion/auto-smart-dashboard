@@ -1,0 +1,364 @@
+{
+  "board": {
+    "key": "ENG",
+    "name": "Engagement",
+    "url": "https://htmedia.atlassian.net/jira/software/projects/ENG/boards"
+  },
+  "session": {
+    "last_active": "2026-03-02T00:00:00Z",
+    "last_user": "tarun.kumar@htdigital.in",
+    "session_count": 3
+  },
+  "handoff": {
+    "last_action": "PRD – HT Astro App – v1.0 published to Confluence ENGAGEMENT space (Page 1536720897). Jira Epic ENG-6059 created and remote linked to PRD.",
+    "status": "awaiting_input",
+    "next_step": "Two PRDs now In Review: (1) HT Astro App PRD at https://htmedia.atlassian.net/wiki/spaces/ENGAGEMENT/pages/1536720897 — collect approver sign-offs §8 and confirm Engineering Lead + Design Lead. (2) User Profile Merging PRD at https://htmedia.atlassian.net/wiki/spaces/ENGAGEMENT/pages/1528463365 — same approver collection needed. Ask user which to prioritise next.",
+    "blocked_reason": null
+  },
+  "active_work": {
+    "epic_key": "ENG-6059",
+    "epic_title": "HT Astro App – Phase 1 Build (AI-first Vedic Astrology Platform)",
+    "prd_status": "review",
+    "prd_confluence_url": "https://htmedia.atlassian.net/wiki/spaces/ENGAGEMENT/pages/1536720897",
+    "jira_readiness_score": null,
+    "jira_readiness_status": "not_checked"
+  },
+  "previous_work": {
+    "epic_key": "ENG-6026",
+    "epic_title": "User Profile Merging — Backward-Compat Token Login + Merged ClientId Return",
+    "prd_status": "review",
+    "prd_confluence_url": "https://htmedia.atlassian.net/wiki/spaces/ENGAGEMENT/pages/1528463365",
+    "jira_readiness_score": null,
+    "jira_readiness_status": "not_checked"
+  },
+  "brd_references": {
+    "brd_input_summary": "User profile merging: link old user to new merged user, allow login with old token (backward compat), return merged clientId to client system so they can update their records.",
+    "keywords_extracted": [
+      "user merge",
+      "profile merge",
+      "account merge",
+      "login token",
+      "clientId",
+      "backward compatibility",
+      "old token",
+      "client system update",
+      "merged user link"
+    ],
+    "jira_references": [
+      {
+        "key": "ENG-3885",
+        "type": "Epic",
+        "status": "Open",
+        "summary": "API Standardisation for Logins",
+        "relevance": "Parent epic for login API standardisation \u2014 new feature should be a Story under this",
+        "informs_prd_section": "6. Technical Specification, 7. Dependencies"
+      },
+      {
+        "key": "ENG-5735",
+        "type": "Story",
+        "status": "Open",
+        "summary": "Add merge support in single API",
+        "relevance": "DIRECTLY OVERLAPPING \u2014 open story for merge support in single API; must check scope before creating new Epic",
+        "informs_prd_section": "3. Feature Scope, 6. Technical Specification"
+      },
+      {
+        "key": "ENG-5742",
+        "type": "Sub-task",
+        "status": "Open",
+        "summary": "Dev test: merge account feature for single API",
+        "relevance": "Test coverage for ENG-5735; informs acceptance criteria",
+        "informs_prd_section": "4. Acceptance Criteria"
+      },
+      {
+        "key": "ENG-5670",
+        "type": "Task",
+        "status": "Closed",
+        "summary": "Merging Scenario Enhancements",
+        "relevance": "Previous merging scenario work \u2014 review for edge cases already handled",
+        "informs_prd_section": "3. Feature Scope, 5. Edge Cases"
+      },
+      {
+        "key": "ENG-5577",
+        "type": "Sub-task",
+        "status": "Closed",
+        "summary": "Update user data, handle sign-in/sign-up, and merge profiles during login",
+        "relevance": "Prior implementation of profile merge during login (Dezerv SSO); reuse patterns",
+        "informs_prd_section": "6. Technical Specification"
+      },
+      {
+        "key": "ENG-5534",
+        "type": "Story",
+        "status": "Closed",
+        "summary": "Dezerv SSO Login Fix",
+        "relevance": "Parent of ENG-5577; prior merge-on-login implementation for cross-platform SSO",
+        "informs_prd_section": "2. Background, 6. Technical Specification"
+      },
+      {
+        "key": "ENG-4107",
+        "type": "Task",
+        "status": "On Hold",
+        "summary": "Merging User Profiles on CRIF SDK For logged in users",
+        "relevance": "ON HOLD \u2014 merging user profiles for logged-in users on CRIF/Loan flows; may overlap or be superseded by this BRD",
+        "informs_prd_section": "2. Background, 3. Feature Scope"
+      },
+      {
+        "key": "ENG-3220",
+        "type": "Story",
+        "status": "Open",
+        "summary": "Client id and Auth token for OTP Verified users on Third Party",
+        "relevance": "HIGHEST priority open story \u2014 clientId + auth token generation for third-party users; directly informs clientId return logic",
+        "informs_prd_section": "3. Feature Scope, 6. Technical Specification"
+      },
+      {
+        "key": "ENG-5996",
+        "type": "Task",
+        "status": "Closed",
+        "summary": "Duplicate Client IDs",
+        "relevance": "Previous duplicate clientId bug \u2014 defines constraint: merged users must not share clientId",
+        "informs_prd_section": "4. Acceptance Criteria, 5. Edge Cases"
+      },
+      {
+        "key": "ENG-4418",
+        "type": "Task",
+        "status": "Open",
+        "summary": "Google onetap login process correction to improve clientId fill rate",
+        "relevance": "Open task on clientId fill rate; token/clientId assignment during login flows",
+        "informs_prd_section": "6. Technical Specification"
+      },
+      {
+        "key": "ENG-5871",
+        "type": "Epic",
+        "status": "Open",
+        "summary": "Login SDK creation for Apps",
+        "relevance": "Login SDK epic; backward-compat token handling must align with this SDK",
+        "informs_prd_section": "7. Dependencies"
+      },
+      {
+        "key": "ENG-6017",
+        "type": "Task",
+        "status": "Open",
+        "summary": "Flutter Login SDK Integration to HT App",
+        "relevance": "Flutter SDK integration in active sprint; old-token backward compat must not break this integration",
+        "informs_prd_section": "7. Dependencies"
+      }
+    ],
+    "confluence_references": [
+      {
+        "title": "SSO Login in Web & Mweb",
+        "space": "IAAM",
+        "updated": "2025-02-24",
+        "url": "https://htmedia.atlassian.net/wiki/spaces/IAAM/pages/848560145",
+        "relevance": "Technical implementation guide for SSO SDK login; token handling patterns",
+        "informs_prd_section": "6. Technical Specification"
+      },
+      {
+        "title": "SSO Cross Domain auto Login POC",
+        "space": "TEC",
+        "updated": "2025-04-02",
+        "url": "https://htmedia.atlassian.net/wiki/spaces/TEC/pages/915013653",
+        "relevance": "Cross-domain SSO POC \u2014 iframe-based auth; informs token sharing across tenants",
+        "informs_prd_section": "6. Technical Specification, 7. Dependencies"
+      },
+      {
+        "title": "Board Results 2025 - SSO & Performance plan",
+        "space": "IAAM",
+        "updated": "2025-03-12",
+        "url": "https://htmedia.atlassian.net/wiki/spaces/IAAM/pages/872120339",
+        "relevance": "SSO infra plan; MongoDB + Redis connection pool; informs NFRs on performance for merged user lookups",
+        "informs_prd_section": "8. Non-Functional Requirements"
+      }
+    ],
+    "user_exclusions": [],
+    "deep_read_completed": [
+      "ENG-3885",
+      "ENG-5577",
+      "ENG-5534",
+      "ENG-5735",
+      "ENG-4107",
+      "ENG-3220",
+      "ENG-5996",
+      "ENG-5871",
+      "848560145",
+      "895942659",
+      "872120339",
+      "915013653"
+    ],
+    "saved_at": "2026-02-26T06:41:38Z",
+    "brd_scope": {
+      "success_criteria": [
+        "Old-token login success rate > 99.5%",
+        "CDP analysis enabled on merged users \u2014 merged user link persisted and queryable"
+      ],
+      "target_personas": [
+        "End user \u2014 browser/app holding old token from a pre-merge account",
+        "Third-party client system \u2014 API consumer that stores clientId and must be notified of the new merged clientId"
+      ],
+      "platform_scope": {
+        "platforms": [
+          "Web",
+          "MWeb",
+          "App (iOS)",
+          "App (Android)",
+          "App (Flutter)"
+        ],
+        "tenants": [
+          "HT",
+          "Livemint",
+          "Live Hindustan",
+          "Personal Finance"
+        ]
+      },
+      "out_of_scope": [
+        "TBD \u2014 to be confirmed by PM"
+      ],
+      "business_context": "Duplicate accounts arising from multi-platform SSO cause login failures and fragmented CDP user profiles. Client systems holding stale clientIds need automatic notification on merge.",
+      "approvers": [],
+      "design_artifacts": null,
+      "confirmed_at": "2026-02-26T07:32:33Z"
+    }
+  },
+  "decisions": [
+    {
+      "date": "2026-03-02",
+      "decision": "HT Astro App PRD v1.0 published to Confluence ENGAGEMENT space. Jira Epic ENG-6059 created in ENG board.",
+      "rationale": "New standalone astrology mobile app (Android + iOS). Phase 1 scope: AI Panditji chatbot, free Kundali, Mood Check adaptive AI, Decision Risk Check, 90-Day Forecast, report monetisation, Astro Product Shop. Competitors: AstroSage (80% market share) and AstroTalk (₹140Cr e-commerce). Differentiation: adaptive AI personalisation via Mood Check — no competitor has this."
+    }
+  ],
+  "pending_actions": [
+    {
+      "id": 1,
+      "action": "Confirm Engineering Lead for ENG board",
+      "owner": "tarun.kumar@htdigital.in",
+      "priority": "medium",
+      "due": null
+    },
+    {
+      "id": 2,
+      "action": "Confirm Design Lead for ENG board",
+      "owner": "tarun.kumar@htdigital.in",
+      "priority": "medium",
+      "due": null
+    }
+  ],
+  "stakeholders": {
+    "product_manager": "tarun.kumar@htdigital.in",
+    "engineering_lead": null,
+    "design_lead": null,
+    "executive_sponsor": null
+  },
+  "intelligence": {
+    "scanned_at": "2026-02-26T06:05:00Z",
+    "product_areas": [
+      "SSO & Login (Login SDK, SSO Performance)",
+      "User Engagement (Quiz, Predictors, Loyalty)",
+      "Web Vitals & Performance",
+      "ImpactLoop AI / Business Intelligence",
+      "API Standardisation"
+    ],
+    "active_epics": [
+      {
+        "key": "ENG-5983",
+        "title": "ImpactLoop AI \u2013 Alignment to Business Impact Intelligence",
+        "status": "Open"
+      },
+      {
+        "key": "ENG-5890",
+        "title": "Multiple Question Quiz integration for users on HT Web",
+        "status": "Open"
+      },
+      {
+        "key": "ENG-5261",
+        "title": "SSO and VMS Performance Optimisation",
+        "status": "In Progress"
+      },
+      {
+        "key": "ENG-5871",
+        "title": "Login SDK creation for Apps",
+        "status": "Open"
+      },
+      {
+        "key": "ENG-3885",
+        "title": "API Standardisation for Logins",
+        "status": "Open"
+      },
+      {
+        "key": "ENG-5332",
+        "title": "Loyalty on LH App",
+        "status": "In QA"
+      },
+      {
+        "key": "ENG-5609",
+        "title": "Improve web vitals for Engagement Modules",
+        "status": "Open"
+      }
+    ],
+    "ac_format": "to_be_determined",
+    "ac_min_count": 2,
+    "recurring_user_types": [
+      "logged-in user",
+      "app user",
+      "web user"
+    ],
+    "nfr_baselines": {
+      "performance": [
+        "SSO/VMS performance optimisation in progress (ENG-5261)",
+        "Web vitals improvement in progress (ENG-5609)"
+      ],
+      "analytics": [
+        "Analytics events instrumented on Quiz features (ENG-5665, ENG-5962)",
+        "ECHO event framework likely in use"
+      ],
+      "compatibility": [
+        "Flutter/Native Apps (iOS + Android)",
+        "MWeb",
+        "Sites: LM, LH, HT"
+      ]
+    },
+    "sprint_labels": [
+      "Nov1_2025",
+      "Nov2_2025",
+      "Dec1_2025",
+      "Jan1_2025",
+      "Jan1_2026",
+      "Jan2_2026"
+    ],
+    "active_feature_areas": [
+      "Login/SSO",
+      "Quiz/Engagement",
+      "Loyalty",
+      "Web Vitals",
+      "AI/ImpactLoop"
+    ],
+    "risk_areas": [
+      "SSO integration complexity (multiple boards impacted)",
+      "Login SDK cross-platform (Flutter + Native)"
+    ],
+    "open_blockers": [],
+    "stakeholders_detected": {
+      "engineering_lead": null,
+      "design_lead": null
+    },
+    "components": [],
+    "labels": [
+      "Dec1_2025",
+      "Jan1_2025",
+      "Jan1_2026",
+      "Jan2_2026",
+      "Nov1_2025",
+      "Nov2_2025",
+      "tech_task"
+    ]
+  },
+  "competitive_research": {
+    "feature": null,
+    "competitors_evaluated": [],
+    "urls_scraped": [],
+    "perplexity_queries": [],
+    "key_findings": null,
+    "differentiation_opportunities": [],
+    "saved_at": null,
+    "rounds_completed": 0,
+    "human_approved": false,
+    "approved_at": null
+  }
+}

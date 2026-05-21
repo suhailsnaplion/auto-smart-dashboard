@@ -1,0 +1,52 @@
+{
+  "color": {
+    "brand": {
+      "primary":   { "value": "#0052CC", "type": "color", "description": "Primary brand blue" },
+      "secondary": { "value": "#F4F5F7", "type": "color", "description": "Light grey background" }
+    },
+    "semantic": {
+      "success":   { "value": "#36B37E", "type": "color" },
+      "warning":   { "value": "#FFAB00", "type": "color" },
+      "error":     { "value": "#FF5630", "type": "color" },
+      "info":      { "value": "#0052CC", "type": "color" }
+    },
+    "neutral": {
+      "100": { "value": "#FAFAFA", "type": "color" },
+      "200": { "value": "#F4F5F7", "type": "color" },
+      "300": { "value": "#EBECF0", "type": "color" },
+      "400": { "value": "#C1C7D0", "type": "color" },
+      "500": { "value": "#7A869A", "type": "color" },
+      "600": { "value": "#505F79", "type": "color" },
+      "700": { "value": "#344563", "type": "color" },
+      "800": { "value": "#172B4D", "type": "color" },
+      "900": { "value": "#091E42", "type": "color" }
+    },
+    "text": {
+      "primary":   { "value": "#091E42", "type": "color" },
+      "secondary": { "value": "#505F79", "type": "color" },
+      "disabled":  { "value": "#7A869A", "type": "color" },
+      "inverse":   { "value": "#FFFFFF", "type": "color" }
+    },
+    "surface": {
+      "default":   { "value": "#FFFFFF", "type": "color" },
+      "raised":    { "value": "#FAFAFA", "type": "color" },
+      "overlay":   { "value": "#F4F5F7", "type": "color" },
+      "sunken":    { "value": "#EBECF0", "type": "color" }
+    },
+    "dark": {
+      "brand": {
+        "primary":   { "value": "#4C9AFF", "type": "color" },
+        "secondary": { "value": "#1D2125", "type": "color" }
+      },
+      "text": {
+        "primary":   { "value": "#C7D1DB", "type": "color" },
+        "secondary": { "value": "#8C9BAB", "type": "color" }
+      },
+      "surface": {
+        "default":   { "value": "#161A1D", "type": "color" },
+        "raised":    { "value": "#1D2125", "type": "color" },
+        "overlay":   { "value": "#22272B", "type": "color" }
+      }
+    }
+  }
+}

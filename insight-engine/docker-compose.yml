@@ -1,0 +1,13 @@
+version: "3.9"
+
+services:
+  insight-engine:
+    build: .
+    ports:
+      - "3000:3000"
+    env_file:
+      - .env.local
+    restart: unless-stopped
+    # The container must be on a network that has VPN access to MongoDB.
+    # If your Docker host is already on VPN, no extra config needed.
+    # Otherwise see README section "VPN + Docker".

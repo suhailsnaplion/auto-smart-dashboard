@@ -1,0 +1,88 @@
+{
+  "board": {
+    "key": "DPS",
+    "name": "Digital Product Strategy",
+    "url": "https://htmedia.atlassian.net/jira/software/projects/DPS/boards"
+  },
+  "session": {
+    "last_active": "2026-04-22T09:43:49.028Z",
+    "last_user": "mohd.suhail@htdigital.in",
+    "session_count": 1
+  },
+  "intelligence": {
+    "scanned_at": "2026-04-22T09:43:49.006Z",
+    "total_issues": 0,
+    "type_breakdown": {},
+    "status_breakdown": {},
+    "epics_total": 0,
+    "epics_open": 0,
+    "open_epics_sample": [],
+    "bugs_total": 0,
+    "top_reporters": [],
+    "top_assignees": [],
+    "top_labels": [],
+    "ac_format": "given_when_then",
+    "ac_min_count": 2,
+    "nfr_baselines": {
+      "performance": null,
+      "analytics": null,
+      "compatibility": null
+    }
+  },
+  "handoff": {
+    "last_action": "Board Intelligence Scan completed",
+    "status": "in_progress",
+    "next_step": "Awaiting BRD input from user to start PRD workflow",
+    "blocked_reason": null
+  },
+  "active_work": {
+    "epic_key": null,
+    "epic_title": null,
+    "prd_status": "not_started",
+    "prd_confluence_url": null,
+    "jira_readiness_score": null,
+    "jira_readiness_status": "not_checked"
+  },
+  "brd_references": {
+    "brd_input_summary": null,
+    "keywords_extracted": [],
+    "jira_references": [],
+    "confluence_references": [],
+    "user_exclusions": [],
+    "deep_read_completed": [],
+    "brd_scope": {
+      "success_criteria": [],
+      "target_personas": [],
+      "platform_scope": {
+        "platforms": [],
+        "tenants": []
+      },
+      "out_of_scope": [],
+      "business_context": null,
+      "approvers": [],
+      "design_artifacts": null,
+      "confirmed_at": null
+    },
+    "saved_at": null
+  },
+  "competitive_research": {
+    "feature": null,
+    "rounds_completed": 0,
+    "competitors_evaluated": [],
+    "urls_scraped": [],
+    "perplexity_queries": [],
+    "key_findings": null,
+    "differentiation_opportunities": [],
+    "human_approved": false,
+    "approved_at": null,
+    "saved_at": null
+  },
+  "decisions": [],
+  "pending_actions": [],
+  "stakeholders": {
+    "product_manager": "mohd.suhail@htdigital.in",
+    "engineering_lead": null,
+    "design_lead": null,
+    "executive_sponsor": null
+  }
+}

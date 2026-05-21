@@ -1,0 +1,27 @@
+{
+  "radius": {
+    "none":   { "value": "0px",   "type": "borderRadius", "description": "Sharp — editorial/table borders" },
+    "sm":     { "value": "2px",   "type": "borderRadius" },
+    "base":   { "value": "4px",   "type": "borderRadius", "description": "Default — buttons, inputs, cards" },
+    "md":     { "value": "6px",   "type": "borderRadius" },
+    "lg":     { "value": "8px",   "type": "borderRadius", "description": "Cards, modals" },
+    "xl":     { "value": "12px",  "type": "borderRadius" },
+    "2xl":    { "value": "16px",  "type": "borderRadius" },
+    "pill":   { "value": "9999px","type": "borderRadius", "description": "Badges, tags, pill buttons" },
+    "circle": { "value": "50%",   "type": "borderRadius", "description": "Avatars, icon buttons" }
+  },
+  "border": {
+    "width": {
+      "none":   { "value": "0px", "type": "borderWidth" },
+      "thin":   { "value": "1px", "type": "borderWidth" },
+      "medium": { "value": "2px", "type": "borderWidth" },
+      "thick":  { "value": "3px", "type": "borderWidth" }
+    },
+    "color": {
+      "default":  { "value": "#EBECF0", "type": "color" },
+      "strong":   { "value": "#C1C7D0", "type": "color" },
+      "focus":    { "value": "#0052CC", "type": "color" },
+      "error":    { "value": "#FF5630", "type": "color" }
+    }
+  }
+}
